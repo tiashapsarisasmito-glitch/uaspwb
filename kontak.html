@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Kontak</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    margin:0;
+    background:#FFF7FB;
+    color:#6A2E46;
+}
+
+/* ===== HEADER ===== */
+.header-bg{
+    background:#FFDDEA;
+    height:220px; 
+    border-bottom-left-radius:120px;
+    border-bottom-right-radius:120px;
+    position:relative;
+}
+
+/* ===== MENU ===== */
+nav{
+    margin-top:-40px;
+    display:flex;
+    justify-content:center;
+}
+.nav-capsule{
+    background:white;
+    padding:10px 14px;
+    border-radius:45px;
+    display:flex;
+    gap:6px;
+    position:relative;
+    z-index:1; 
+    box-shadow:0 8px 20px rgba(243,166,200,0.25); 
+}
+.nav-capsule a{
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:30px;
+    color:#F3A6C8;          
+    font-weight:600;
+    font-size:14px;
+    transition:0.3s;
+    position:relative;
+    z-index:2; 
+}
+.nav-capsule a:hover,
+.nav-capsule a.active{
+    background:#FFD0E3;
+    color:#B85A82;
+}
+
+/* ===== SECTION KONTAK ===== */
+section{
+    padding:100px 20px 70px;
+    text-align:center;
+    animation:fade 0.8s ease;
+}
+section h1{
+    margin-bottom:30px;
+    color:#B85A82;
+}
+
+/* ===== KONTAK INFO ===== */
+.contact-info{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    margin-bottom:40px;
+}
+.contact-info a{
+    text-decoration:none;
+    color:#B85A82;
+    font-weight:600;
+    font-size:16px;
+    transition:0.3s;
+}
+.contact-info a:hover{
+    color:#F36AA3;
+}
+
+/* ===== FORM KONTAK ===== */
+.contact-form{
+    max-width:500px;
+    margin:0 auto;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+.contact-form input,
+.contact-form textarea{
+    padding:12px 15px;
+    border-radius:12px;
+    border:1px solid #F3A6C8;
+    font-size:14px;
+    resize:none;
+}
+.contact-form textarea{
+    height:120px;
+}
+.contact-form button{
+    padding:12px;
+    background:#F3A6C8;
+    color:white;
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+.contact-form button:hover{
+    background:#B85A82;
+}
+
+/* ===== ANIMASI ===== */
+@keyframes fade{
+    from{opacity:0; transform:translateY(25px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header-bg"></div>
+
+<!-- MENU -->
+<nav>
+    <div class="nav-capsule">
+        <a href="home.html">Home</a>
+        <a href="profil.html">Profil</a>
+        <a href="project.html">Karya</a>
+        <a href="media.html">Media</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="kontak.html" class="active">Kontak</a>
+    </div>
+</nav>
+
+<!-- SECTION KONTAK -->
+<section>
+    <h1>Kontak Saya</h1>
+
+    <!-- Info Kontak -->
+    <div class="contact-info">
+        <a href="https://www.instagram.com/ti444ss?igsh=cDQwdHVrYnJ5dHQw" target="_blank">Instagram</a>
+        <a href="https://wa.me/628581403941" target="_blank">WhatsApp</a>
+        <a href="mailto:tiashapsari.sasmito@gmail.com" target="_blank">Email</a>
+    </div>
+
+    <!-- Form Kontak -->
+    <form class="contact-form">
+        <input type="text" name="nama" placeholder="Nama" required>
+        <input type="email" name="email" placeholder="Email" required>
+        <textarea name="pesan" placeholder="Isi Pesan" required></textarea>
+        <button type="submit">Kirim</button>
+    </form>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Home</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    margin:0;
+    background:#FFF7FB;
+    color:#6A2E46;
+}
+
+/* ===== HEADER KOTAK MELENGKUNG ===== */
+.header-bg{
+    background:#FFDDEA;
+    height:320px;
+    border-bottom-left-radius:120px;
+    border-bottom-right-radius:120px;
+    position:relative;
+}
+
+/* ===== PROFIL NAIK KE ATAS ===== */
+.profile-box{
+    position:absolute;
+    bottom:-110px;   /* naik lagi */
+    left:50%;
+    transform:translateX(-50%);
+    text-align:center;
+}
+.profile-box img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    border:8px solid white;
+    object-fit:cover;
+    box-shadow:0 12px 28px rgba(243,166,200,0.45);
+    animation:pop 0.9s ease;
+}
+.profile-box h2{
+    margin:14px 0 2px;
+    font-size:22px;
+}
+.profile-box p{
+    margin:0;
+    font-size:14px;
+    color:#B85A82;
+}
+
+/* ===== MENU KAPSUL SATU ===== */
+nav{
+    margin-top:130px;
+    display:flex;
+    justify-content:center;
+}
+
+.nav-capsule{
+    background:white;
+    padding:10px 14px;
+    border-radius:45px;
+    display:flex;
+    gap:6px;
+    box-shadow:0 8px 20px rgba(243,166,200,0.35);
+}
+
+.nav-capsule a{
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:30px;
+    color:#F3A6C8;
+    font-weight:600;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.nav-capsule a:hover{
+    background:#FFD0E3;
+    color:#B85A82;
+    transform:translateY(-2px);
+}
+
+/* ===== SECTION ===== */
+section{
+    padding:70px 20px;
+    text-align:center;
+    animation:fade 0.8s ease;
+}
+
+/* ===== ANIMASI ===== */
+@keyframes pop{
+    from{transform:scale(0.6); opacity:0;}
+    to{transform:scale(1); opacity:1;}
+}
+@keyframes fade{
+    from{opacity:0; transform:translateY(25px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header-bg">
+    <div class="profile-box">
+        <img src="profil 2.jpeg" alt="Foto Profil">
+        <h2>Tias Hapsari Sasmito</h2>
+        <p>Portofolio Digital</p>
+    </div>
+</div>
+
+<!-- MENU -->
+<nav>
+    <div class="nav-capsule">
+        <a href="index1.html">Home</a>
+        <a href="profil.html">Profil</a>
+        <a href="project.html">Karya</a>
+        <a href="media.html">Media</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+
+<!-- ISI -->
+<section>
+    <h1>Selamat Datang</h1>
+    <p>Website portofolio Sederhana Saya</p>
+</section>
+
+</body>
+</html>

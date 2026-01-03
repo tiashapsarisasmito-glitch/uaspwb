@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Informasi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    margin:0;
+    background:#FFF7FB;
+    color:#6A2E46;
+}
+
+/* ===== HEADER ===== */
+.header-bg{
+    background:#FFDDEA;
+    height:220px; 
+    border-bottom-left-radius:120px;
+    border-bottom-right-radius:120px;
+    position:relative;
+}
+
+/* ===== MENU ===== */
+nav{
+    margin-top:-40px;
+    display:flex;
+    justify-content:center;
+}
+.nav-capsule{
+    background:white;
+    padding:10px 14px;
+    border-radius:45px;
+    display:flex;
+    gap:6px;
+    position:relative;
+    z-index:1; 
+    box-shadow:0 8px 20px rgba(243,166,200,0.25); 
+}
+.nav-capsule a{
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:30px;
+    color:#F3A6C8;          
+    font-weight:600;
+    font-size:14px;
+    transition:0.3s;
+    position:relative;
+    z-index:2; 
+}
+.nav-capsule a:hover,
+.nav-capsule a.active{
+    background:#FFD0E3;
+    color:#B85A82;
+}
+
+/* ===== SECTION INFORMASI ===== */
+section{
+    padding:100px 20px 70px;
+    text-align:center;
+    animation:fade 0.8s ease;
+}
+section h1{
+    margin-bottom:30px;
+    color:#B85A82;
+}
+
+/* ===== GRID VIDEO ===== */
+.video-grid{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap:25px;
+    max-width:1000px;
+    margin:0 auto;
+}
+.video-grid a{
+    display:block;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(243,166,200,0.25);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+.video-grid a:hover{
+    transform:scale(1.05);
+    box-shadow:0 10px 28px rgba(243,166,200,0.35);
+}
+.video-grid img{
+    width:100%;
+    display:block;
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header-bg"></div>
+
+<!-- MENU -->
+<nav>
+    <div class="nav-capsule">
+        <a href="home.html">Home</a>
+        <a href="profil.html">Profil</a>
+        <a href="project.html">Karya</a>
+        <a href="media.html">Media</a>
+        <a href="informasi.html" class="active">Informasi</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+
+<!-- SECTION INFORMASI -->
+<section>
+    <div class="video-grid">
+<div class="video-grid">
+    <!-- Video 1 -->
+    <a href="https://www.youtube.com/watch?v=hMDJyb7VkYw" target="_blank">
+        <img src="https://img.youtube.com/vi/hMDJyb7VkYw/hqdefault.jpg" alt="Tutorial HTML Dasar Indonesia 1">
+    </a>
+
+    <!-- Video 2 -->
+    <a href="https://www.youtube.com/watch?v=0oA1Z6UKM5M" target="_blank">
+        <img src="https://img.youtube.com/vi/0oA1Z6UKM5M/hqdefault.jpg" alt="Belajar HTML dari Nol Sampai Mahir">
+    </a>
+
+    <!-- Video 3 -->
+    <a href="https://www.youtube.com/watch?v=NBZ9Ro6UKV8" target="_blank">
+        <img src="https://img.youtube.com/vi/NBZ9Ro6UKV8/hqdefault.jpg" alt="HTML Basics Introduction">
+    </a>
+</div>
+
+</body>
+</html>

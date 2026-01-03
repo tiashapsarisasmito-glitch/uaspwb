@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>Profil</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+body{
+    margin:0;
+    background:#FFF7FB;
+    color:#6A2E46;
+}
+
+/* ===== HEADER ===== */
+.header-bg{
+    background:#FFDDEA;
+    height:220px; 
+    border-bottom-left-radius:120px;
+    border-bottom-right-radius:120px;
+    position:relative;
+}
+
+/* ===== MENU ===== */
+nav{
+    margin-top:-40px;
+    display:flex;
+    justify-content:center;
+}
+.nav-capsule{
+    background:white;
+    padding:10px 14px;
+    border-radius:45px;
+    display:flex;
+    gap:6px;
+    position:relative;
+    z-index:1; /* pastikan menu di atas garis */
+    box-shadow:0 8px 20px rgba(243,166,200,0.25); /* shadow lembut di belakang */
+}
+.nav-capsule a{
+    text-decoration:none;
+    padding:8px 16px;
+    border-radius:30px;
+    color:#F3A6C8;          
+    font-weight:600;
+    font-size:14px;
+    transition:0.3s;
+    position:relative;
+    z-index:2; /* pastikan teks di atas shadow/garis */
+}
+.nav-capsule a:hover,
+.nav-capsule a.active{
+    background:#FFD0E3;
+    color:#B85A82;
+}
+
+/* ===== SECTION PROFIL ===== */
+section{
+    padding:100px 20px 70px;
+    text-align:center;
+    animation:fade 0.8s ease;
+}
+.profile-box{
+    display:inline-block;
+    text-align:center;
+    background:#FFFFFF;
+    padding:30px 25px;
+    border-radius:30px;
+    box-shadow:0 12px 25px rgba(243,166,200,0.25);
+}
+.profile-box img{
+    width:150px;
+    height:150px;
+    border-radius:50%;
+    object-fit:cover;
+    border:7px solid #FFDDEA;
+    margin-bottom:15px;
+}
+.profile-box h2{
+    margin:8px 0 4px;
+    font-size:20px;
+    color:#B85A82;
+}
+.profile-box p{
+    margin:4px 0;
+    font-size:14px;
+    color:#9B4C6A;
+}
+
+/* ===== ANIMASI ===== */
+@keyframes fade{
+    from{opacity:0; transform:translateY(25px);}
+    to{opacity:1; transform:translateY(0);}
+}
+</style>
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header-bg"></div>
+
+<!-- MENU -->
+<nav>
+    <div class="nav-capsule">
+        <a href="index1.html">Home</a>
+        <a href="profil.html" class="active">Profil</a>
+        <a href="project.html">Karya</a>
+        <a href="media.html">Media</a>
+        <a href="informasi.html">Informasi</a>
+        <a href="kontak.html">Kontak</a>
+    </div>
+</nav>
+
+<!-- SECTION PROFIL -->
+<section>
+    <div class="profile-box">
+        <img src="profil 1.jpeg" alt="Foto Profil">
+        <h2>Tias Hapsari Sasmito</h2>
+        <p>NIM: 251011700415</p>
+        <p>Program Studi: Sistem Informasi</p>
+    </div>
+</section>
+
+</body>
+</html>
